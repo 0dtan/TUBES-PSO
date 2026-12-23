@@ -1,0 +1,13 @@
+Ticker saham yang kami pilih:
+
+BUMI BBCA CTRA
+
+Anggota Kelompok
+
+- Dhitan Hakim Arendrayuda 108102500027
+- Luqman Syarif Rahmadani 108102530007
+- Muhammad Ghufroon 108102530005
+
+Link Colab:
+
+https://colab.research.google.com/drive/1S4PnEplcDECpuuTcgckwgY9JEJ2IcJ8I?usp=sharing
